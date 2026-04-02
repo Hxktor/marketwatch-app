@@ -1,0 +1,103 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+.main {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* API key warning banner */
+.apiBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: rgba(245, 197, 66, 0.08);
+  border: 1px solid rgba(245, 197, 66, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.6;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.bannerIcon {
+  font-size: 18px;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.apiBanner code {
+  background: rgba(255,255,255,0.08);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--gold);
+}
+
+.apiBanner a {
+  color: var(--accent2);
+  text-decoration: none;
+}
+.apiBanner a:hover { text-decoration: underline; }
+
+/* Search section */
+.searchSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionLabel {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  padding-left: 4px;
+}
+
+/* Watchlist section */
+.watchlistSection {
+  flex: 1;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.footer a {
+  color: var(--accent2);
+  text-decoration: none;
+}
+.footer a:hover { text-decoration: underline; }
+
+.footerDot { opacity: 0.4; }
+
+@media (max-width: 600px) {
+  .main { padding: 20px 16px 40px; }
+}
